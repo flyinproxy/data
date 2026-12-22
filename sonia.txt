@@ -2,4 +2,4 @@
 #EXT-X-VERSION:3
 #EXT-X-INDEPENDENT-SEGMENTS
 #EXT-X-STREAM-INF:BANDWIDTH=4571600,AVERAGE-BANDWIDTH=3955600,CODECS="avc1.640028,mp4a.40.2",RESOLUTION=1920x1080,FRAME-RATE=50.000
-hdntl=exp=1797971675~acl=%2f*~id=408cbebd-ccd0-4158-84c4-2d2c3f476a1f~data=hdntl~hmac=efd4f4743317027572f9d98726806d8deb155d6b6273c73cbcb567d24a29b5da/master_3500.m3u8?aka_me_session_id=AAAAAAAAAADb3iprAAAAAINBTd+UMthM7qvCW9BirLzI38mvl3mF2w3sa+XZaAELa5tX2zZYv9x2One%2fXeUBlGv1OKMHXqzY&aka_media_format_type=hls
+hdntl=exp=1798001466~acl=%2f*~id=6317363e-2f2f-42e3-9a47-04b7ad889cd1~data=hdntl~hmac=edaeaac8c4fd8755ba03006d2f40afe8e5efeb5b9527c2b54cca758c3fdaeeb5/master_3500.m3u8?aka_me_session_id=AAAAAAAAAAA6UytrAAAAAKcbMLB0u%2fhz531MKhuZLVqojRpffEJb+hjbfy3rzrLI24BuvN5JqZ+LeyXBBkVWVNvfTTpVSYRr&aka_media_format_type=hls
